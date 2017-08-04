@@ -1,12 +1,28 @@
 ### A mech is a sum of its parts and should be highly customisable.
 
-The following document is the specification of the mech resource model.
+The following document is the specification of the mech data model.
 
 + Mech
 + Frame
-+ Parts
++ Hardware
 + Resources
 + Weapons
+
+**Hardware:**
+
+Hardware has mass.
+Software can be installed on hardware.
+
+**Resources:**
+
+Hardware can generate or use resources.
+
++ Hitpoints
++ Fuel
++ Hydraulics
++ Electricity
++ Heat
++ Ammo
 
 **Example:**
 
