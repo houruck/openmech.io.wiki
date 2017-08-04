@@ -5,9 +5,9 @@ The following document is the specification of the mech data model.
 + Mech
    + Frame
       + Hardware
-            - Resources
-            - Software
-            - Weapons
+            + Resources
+            + Software
+            + Weapons
 
 **Hardware:**
 
