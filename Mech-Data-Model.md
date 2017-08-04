@@ -3,7 +3,9 @@
 The following document is the specification of the mech data model.
 
 + Mech
+
 + Frame
+
 + Hardware
 * Resources
 * Software
