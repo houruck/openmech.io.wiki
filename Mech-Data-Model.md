@@ -1,4 +1,4 @@
-# A mech is a sum of its parts and should be highly customisable.
+### A mech is a sum of its parts and should be highly customisable.
 
 The following document is the specification of the mech resource model.
 
@@ -9,8 +9,6 @@ The following document is the specification of the mech resource model.
 + Weapons
 
 **Example:**
-
-A mech is a sum of its parts and should be highly customisable.
 
 ```json
 {
