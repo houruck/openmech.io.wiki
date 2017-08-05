@@ -30,7 +30,7 @@ Software can be installed on hardware.
 **Entity:**
 
 | Name| Logical Type | Description | Other information |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | id | VARCHAR | The unique id of the hardware | Size: # |
 | type | VARCHAR  | The type of the hardware | Size: 1 |
 | name | VARCHAR | The name of the hardware | Size: # |
