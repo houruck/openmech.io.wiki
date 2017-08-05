@@ -57,7 +57,7 @@ Software can be installed on hardware.
 + Manipulator
 + Locomotion
 
-**Entity:**
+**Attributes:**
 
 | Name | Data Type | Other information |
 | --- | --- | --- |
