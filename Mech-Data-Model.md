@@ -11,6 +11,12 @@ The following document is the specification of the mech data model.
 
 **Hardware:**
 
+The parts that make up a mech.
+Chassis is where the cockpit is usually located.
+Head is optional, it usually hosts a sensor suite.
+Manipulators are designed to hold weapons or other materials.
+Locomotion components are responsible for movement.
+Hardpoints are connections or mounting points.
 Hardware has mass.
 Software can be installed on hardware.
 
