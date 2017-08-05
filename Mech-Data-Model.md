@@ -16,11 +16,11 @@ The following document is the specification of the mech data model.
 
 ## 2. Entities 
 
-2.1 Frames
-2.2 Hardware
-2.3 Resources
-2.4 Software
-2.5 Weapons
+*2.1 Frames
+*2.2 Hardware
+*2.3 Resources
+*2.4 Software
+*2.5 Weapons
 
 ## 2.1 Frames:
 
