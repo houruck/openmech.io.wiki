@@ -16,7 +16,7 @@ Chassis is where the cockpit is usually located.
 Head is optional, it usually hosts a sensor suite.
 Manipulators are designed to hold weapons or other materials.
 Locomotion components are responsible for movement.
-Hardpoints are connections or mounting points.
+Hardpoints are connections or mounting points. The engine is a key component acting as a power source.
 Hardware has mass.
 Software can be installed on hardware.
 
