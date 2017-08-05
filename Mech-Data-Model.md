@@ -20,9 +20,18 @@ Hardpoints are connections or mounting points. The engine is a key component act
 Hardware has mass.
 Software can be installed on hardware.
 
+Types:
+
++ Chassis
++ Head
++ Manipulator
++ Locomotion
+
 **Resources:**
 
 Hardware can generate or use resources.
+
+Types:
 
 + Hitpoints
 + Fuel
