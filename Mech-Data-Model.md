@@ -6,7 +6,7 @@ The following document is the specification of the mech data model.
 2. Entities
 3. Relations
 
-## 1. Data domain:
+# 1. Data domain:
 
 | Name| Logical Type | Other information |
 | --- | --- | --- |
@@ -14,7 +14,7 @@ The following document is the specification of the mech data model.
 | type | VARCHAR  | Size: # |
 | name | VARCHAR | Size: # |
 
-## 2. Entities 
+# 2. Entities 
 
 * 2.1 Frames
 * 2.2 Hardware
@@ -22,7 +22,7 @@ The following document is the specification of the mech data model.
 * 2.4 Software
 * 2.5 Weapons
 
-# 2.1 Frames:
+## 2.1 Frames:
 
 **Types:**
 + A - light
@@ -34,7 +34,7 @@ This frame category is ideal for reconnaissance roles.
 Medium frames are all-rounders.
 Heavy frames are the foundations for lumbering giants.
 
-# 2.2 Hardware:
+## 2.2 Hardware:
 
 The parts that make up a mech.
 Chassis is where the cockpit is usually located.
@@ -60,7 +60,7 @@ Software can be installed on hardware.
 | type | Domain: type | The type of the hardware |
 | name | Domain: name | The name of the hardware |
 
-# 2.3 Resources:
+## 2.3 Resources:
 
 Hardware can generate or use resources.
 
@@ -73,7 +73,7 @@ Hardware can generate or use resources.
 + Heat
 + Ammo
 
-# 2.4 Software:
+## 2.4 Software:
 
 Software is a key compontent in Electronic Warfare (EW) and Cyber Warfare (CW).
 Software has minimal hardware requirement.
@@ -85,7 +85,7 @@ Overheated hardware can cause software errors.
 + Firmware
 + Driver
 
-# 2.5 Weapons:
+## 2.5 Weapons:
 
 Weapons can be mounted on hardpoints or used with manipulators. Weapons can have attachments. Weapons usually generate heat and consume ammo.
 
