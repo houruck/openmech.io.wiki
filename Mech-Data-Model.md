@@ -6,12 +6,10 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 
 ## Table of contents:
 
-[2. Entities](#2-entities)
-
-1. Data domain
-2. Entities
-3. Relations
-4. Example
+1. [Data domain](#1-data-domain)
+2. [Entities](#2-entities)
+3. [Relations](#3-relations)
+4. [Example](#4-example)
 
 # 1. Data domain:
 
