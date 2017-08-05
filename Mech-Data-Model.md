@@ -2,6 +2,14 @@
 
 The following document is the specification of the mech data model.
 
+## Data domain:
+
+| Name| Logical Type | Other information |
+| --- | --- | --- |
+| id | VARCHAR | Size: # |
+| type | VARCHAR  | Size: 1 |
+| name | VARCHAR | Size: # |
+
 + Mechs
 + Frames
 + Hardware
@@ -29,11 +37,11 @@ Software can be installed on hardware.
 
 **Entity:**
 
-| Name| Logical Type | Description | Other information |
+| Name| Data Type | Other information |
 | --- | --- | --- | --- |
-| id | VARCHAR | The unique id of the hardware | Size: # |
-| type | VARCHAR  | The type of the hardware | Size: 1 |
-| name | VARCHAR | The name of the hardware | Size: # |
+| id | 	Domain: id| The primary unique id of the hardware |
+| type | Domain: type | The type of the hardware |
+| name | Domain: name | The name of the hardware |
 
 ## Resources:
 
