@@ -9,7 +9,7 @@ The following document is the specification of the mech data model.
 + Software
 + Weapons
 
-**Hardware:**
+## Hardware:
 
 The parts that make up a mech.
 Chassis is where the cockpit is usually located.
@@ -20,18 +20,18 @@ Hardpoints are connections or mounting points. The engine is a key component act
 Hardware has mass.
 Software can be installed on hardware.
 
-Types:
+**Types:**
 
 + Chassis
 + Head
 + Manipulator
 + Locomotion
 
-**Resources:**
+## Resources:
 
 Hardware can generate or use resources.
 
-Types:
+**Types:**
 
 + Hitpoints
 + Fuel
@@ -40,7 +40,7 @@ Types:
 + Heat
 + Ammo
 
-**Example:**
+## Example:
 
 ```json
 {
