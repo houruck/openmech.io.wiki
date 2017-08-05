@@ -2,6 +2,10 @@
 
 The following document is the specification of the mech data model.
 
+1. Data domain
+2. Entities
+3. Relations
+
 ## Data domain:
 
 | Name| Logical Type | Other information |
@@ -78,6 +82,10 @@ Overheated hardware can cause software errors.
 + Operating System
 + Firmware
 + Driver
+
+## Weapons:
+
+Weapons can be mounted on hardpoints or used with manipulators. Weapons can have attachments. Weapons usually generate heat and consume ammo.
 
 ## Example:
 
