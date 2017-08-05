@@ -6,7 +6,7 @@ The following document is the specification of the mech data model.
 2. Entities
 3. Relations
 
-## Data domain:
+## 1. Data domain:
 
 | Name| Logical Type | Other information |
 | --- | --- | --- |
@@ -14,13 +14,15 @@ The following document is the specification of the mech data model.
 | type | VARCHAR  | Size: # |
 | name | VARCHAR | Size: # |
 
-+ Frames
-+ Hardware
-+ Resources
-+ Software
-+ Weapons
+## 2. Entities 
 
-## Frames:
+2.1 Frames
+2.2 Hardware
+2.3 Resources
+2.4 Software
+2.5 Weapons
+
+## 2.1 Frames:
 
 **Types:**
 + A - light
