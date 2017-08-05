@@ -19,6 +19,8 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 | type | VARCHAR  | Size: # |
 | name | VARCHAR | Size: # |
 
+The primary key MUST be a surrogate key. Natural keys can change.
+
 # 2. Entities:
 
 * 2.1 Frames
