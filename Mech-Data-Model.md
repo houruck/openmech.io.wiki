@@ -7,11 +7,8 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 ## Table of contents:
 
 **1. Data domain**
-
 **2. Entities**
-
 **3. Relations**
-
 **4. Example**
 
 # 1. Data domain:
