@@ -42,7 +42,7 @@ Hardware can generate or use resources.
 
 ## Example:
 
-Below is a representation of a light mech in JSON format.
+Below is a representation of a light mech in JSON format. // WIP
 
 ```json
 {
