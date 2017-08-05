@@ -46,36 +46,40 @@ Below is a representation of a light mech in JSON format.
 
 ```json
 {
-  "frame": {
+  "mech": {
     "id": "1",
-    "type": "a",
-    "name": "light frame",
-    "hardware": [
-      {
-        "id": "2",
-        "type": "manipulator",
-        "name": "light arm",
-        "software": [
-          {
-            "id": "1",
-            "type": "firmware",
-            "name": "light arm firmware"
-          }
-        ]
-      },
-      {
-        "id": "2",
-        "type": "manipulator",
-        "name": "light arm",
-        "software": [
-          {
-            "id": "1",
-            "type": "firmware",
-            "name": "light arm firmware"
-          }
-        ]
-      }
-    ]
+    "name": "my little mecha",
+    "frame": {
+      "id": "1",
+      "type": "a",
+      "name": "light frame",
+      "hardware": [
+        {
+          "id": "2",
+          "type": "manipulator",
+          "name": "light arm",
+          "software": [
+            {
+              "id": "1",
+              "type": "firmware",
+              "name": "light arm firmware"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "type": "manipulator",
+          "name": "light arm",
+          "software": [
+            {
+              "id": "1",
+              "type": "firmware",
+              "name": "light arm firmware"
+            }
+          ]
+        }
+      ]
+    }
   }
 }
 ```
