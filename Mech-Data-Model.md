@@ -2,8 +2,8 @@
 
 The following document is the specification of the mech data model.
 
-+ Mech
-+ Frame
++ Mechs
++ Frames
 + Hardware
 + Resources
 + Software
@@ -39,6 +39,18 @@ Hardware can generate or use resources.
 + Electricity
 + Heat
 + Ammo
+
+## Software:
+
+Software is a key compontent in Electronic Warfare (EW) and Cyber Warfare (CW).
+Software has minimal hardware requirement.
+Overheated hardware can cause software errors.
+
+**Types:**
+
++ Operating System
++ Firmware
++ Driver
 
 ## Example:
 
