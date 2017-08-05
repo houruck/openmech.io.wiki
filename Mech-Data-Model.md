@@ -7,7 +7,7 @@ The following document is the specification of the mech data model.
 | Name| Logical Type | Other information |
 | --- | --- | --- |
 | id | VARCHAR | Size: # |
-| type | VARCHAR  | Size: 1 |
+| type | VARCHAR  | Size: # |
 | name | VARCHAR | Size: # |
 
 + Mechs
@@ -16,6 +16,18 @@ The following document is the specification of the mech data model.
 + Resources
 + Software
 + Weapons
+
+## Frames:
+
+**Types:**
++ A - light
++ B - medium
++ C - heavy
+
+Light frames are the mechanical skeletons for power armours and other 
+This frame category is ideal for reconnaissance roles.
+Medium frames are all-rounders.
+Heavy frames are the foundations for lumbering giants.
 
 ## Hardware:
 
