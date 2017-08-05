@@ -94,7 +94,7 @@ Overheated hardware can cause software errors.
 
 Weapons can be mounted on hardpoints or used with manipulators. Weapons can have attachments. Weapons usually generate heat and consume ammo.
 
-## Example:
+# 4. Example:
 
 Below is a representation of a light mech in JSON format. // WIP
 
