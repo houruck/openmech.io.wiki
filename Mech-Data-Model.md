@@ -10,7 +10,6 @@ The following document is the specification of the mech data model.
 | type | VARCHAR  | Size: # |
 | name | VARCHAR | Size: # |
 
-+ Mechs
 + Frames
 + Hardware
 + Resources
