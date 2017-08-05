@@ -15,7 +15,7 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 
 | Name| Logical Type | Other information |
 | --- | --- | --- |
-| id | VARCHAR | Size: # |
+| id | INT | Size: # |
 | type | VARCHAR  | Size: # |
 | name | VARCHAR | Size: # |
 
