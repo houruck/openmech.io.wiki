@@ -104,40 +104,43 @@ Below is a representation of a light mech in JSON format. // WIP
 
 ```json
 {
-  "mech": {
-    "id": "1",
-    "name": "my little mecha",
-    "frame": {
-      "id": "1",
-      "type": "a",
-      "name": "light frame",
-      "hardware": [
-        {
-          "id": "2",
-          "type": "manipulator",
-          "name": "light arm",
-          "software": [
-            {
-              "id": "1",
-              "type": "firmware",
-              "name": "light arm firmware"
-            }
-          ]
-        },
-        {
-          "id": "2",
-          "type": "manipulator",
-          "name": "light arm",
-          "software": [
-            {
-              "id": "1",
-              "type": "firmware",
-              "name": "light arm firmware"
-            }
-          ]
-        }
-      ]
-    }
+  "id": "HWK4522306",
+  "name": "my little mecha",
+  "frame": {
+    "id": "O8NL20KLKJ",
+    "hw_id": "1",
+    "type": "a",
+    "name": "light frame",
+    "hardware": [
+      {
+        "id": "ZJN89B7KQH",
+        "hw_id": "2",
+        "type": "manipulator",
+        "name": "light arm",
+        "software": [
+          {
+            "id": "zfxp9rugve",
+            "sw_id": "1",
+            "type": "firmware",
+            "name": "light arm firmware"
+          }
+        ]
+      },
+      {
+        "id": "SN0JNUSGE3",
+        "hw_id": "2",
+        "type": "manipulator",
+        "name": "light arm",
+        "software": [
+          {
+            "id": "0vxs8w1v1z",
+            "sw_id": "1",
+            "type": "firmware",
+            "name": "light arm firmware"
+          }
+        ]
+      }
+    ]
   }
 }
 ```
