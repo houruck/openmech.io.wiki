@@ -63,7 +63,8 @@ Software can be installed on hardware.
 
 | Name | Data Type | Other information |
 | --- | --- | --- |
-| id | 	Domain: id | The primary unique id of the hardware |
+| id | 	Domain: id | The primary unique id of the hardware instance, serial number |
+| hw_id | Domain: id | The primary unique id of the hardware, model number |
 | type | Domain: type | The type of the hardware |
 | name | Domain: name | The name of the hardware |
 
