@@ -110,19 +110,19 @@ Below is a representation of a light mech in JSON format. // WIP
     "id": "O8NL20KLKJ",
     "hw_id": "1",
     "type": "a",
-    "name": "light frame",
+    "name": "generic light frame",
     "hardware": [
       {
         "id": "GI3BVIZFYK",
         "hw_id": "5",
         "type": "head",
-        "name": "light head",
+        "name": "generic light head",
         "software": [
           {
             "id": "12cn18tty2",
             "sw_id": "4",
             "type": "firmware",
-            "name": "light head firmware"
+            "name": "generic light head firmware"
           },
           {
             "id": "l6kaekd1uh",
@@ -136,7 +136,7 @@ Below is a representation of a light mech in JSON format. // WIP
         "id": "EUJDFZS8VZ",
         "hw_id": "4",
         "type": "chassis",
-        "name": "light chassis",
+        "name": "generic light chassis",
         "software": [
           {
             "id": "l6kaekd1uh",
@@ -150,13 +150,13 @@ Below is a representation of a light mech in JSON format. // WIP
         "id": "ZJN89B7KQH",
         "hw_id": "2",
         "type": "manipulator",
-        "name": "light arm",
+        "name": "generic light arm",
         "software": [
           {
             "id": "zfxp9rugve",
             "sw_id": "1",
             "type": "firmware",
-            "name": "light arm firmware"
+            "name": "generic light arm firmware"
           }
         ]
       },
@@ -164,13 +164,13 @@ Below is a representation of a light mech in JSON format. // WIP
         "id": "SN0JNUSGE3",
         "hw_id": "2",
         "type": "manipulator",
-        "name": "light arm",
+        "name": "generic light arm",
         "software": [
           {
             "id": "0vxs8w1v1z",
             "sw_id": "1",
             "type": "firmware",
-            "name": "light arm firmware"
+            "name": "generic light arm firmware"
           }
         ]
       },
@@ -178,13 +178,13 @@ Below is a representation of a light mech in JSON format. // WIP
         "id": "8BEE23I7OI",
         "hw_id": "3",
         "type": "locomotion",
-        "name": "light leg",
+        "name": "generic light leg",
         "software": [
           {
             "id": "b9ah0wnbes",
             "sw_id": "2",
             "type": "firmware",
-            "name": "light leg firmware"
+            "name": "generic light leg firmware"
           }
         ]
       },
@@ -192,13 +192,13 @@ Below is a representation of a light mech in JSON format. // WIP
         "id": "NSPDXS0ZJB",
         "hw_id": "3",
         "type": "locomotion",
-        "name": "light leg",
+        "name": "generic light leg",
         "software": [
           {
             "id": "jso0tcqpow",
             "sw_id": "2",
             "type": "firmware",
-            "name": "light leg firmware"
+            "name": "generic light leg firmware"
           }
         ]
       }
