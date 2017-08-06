@@ -113,6 +113,40 @@ Below is a representation of a light mech in JSON format. // WIP
     "name": "light frame",
     "hardware": [
       {
+        "id": "GI3BVIZFYK",
+        "hw_id": "5",
+        "type": "head",
+        "name": "light head",
+        "software": [
+          {
+            "id": "12cn18tty2",
+            "sw_id": "4",
+            "type": "firmware",
+            "name": "light head firmware"
+          },
+          {
+            "id": "l6kaekd1uh",
+            "sw_id": "5",
+            "type": "driver",
+            "name": "advanced sensor suite"
+          }
+        ]
+      },
+      {
+        "id": "EUJDFZS8VZ",
+        "hw_id": "4",
+        "type": "chassis",
+        "name": "light chassis",
+        "software": [
+          {
+            "id": "l6kaekd1uh",
+            "sw_id": "3",
+            "type": "operating system",
+            "name": "Mech OS 3.15"
+          }
+        ]
+      },
+      {
         "id": "ZJN89B7KQH",
         "hw_id": "2",
         "type": "manipulator",
@@ -139,6 +173,27 @@ Below is a representation of a light mech in JSON format. // WIP
             "name": "light arm firmware"
           }
         ]
+      },
+      {
+        "id": "8BEE23I7OI",
+        "hw_id": "3",
+        "type": "locomotion",
+        "name": "light leg",
+        "software": [
+          {
+            "id": "b9ah0wnbes",
+            "sw_id": "2",
+            "type": "firmware",
+            "name": "light leg firmware"
+          }
+        ]
+      },
+      {
+        "id": "NSPDXS0ZJB",
+        "hw_id": "3",
+        "type": "locomotion",
+        "name": "light leg",
+        "software": []
       }
     ]
   }
