@@ -193,7 +193,14 @@ Below is a representation of a light mech in JSON format. // WIP
         "hw_id": "3",
         "type": "locomotion",
         "name": "light leg",
-        "software": []
+        "software": [
+          {
+            "id": "jso0tcqpow",
+            "sw_id": "2",
+            "type": "firmware",
+            "name": "light leg firmware"
+          }
+        ]
       }
     ]
   }
