@@ -37,7 +37,7 @@ The primary key MUST be unique and it SHOULD be a surrogate key. Natural keys ca
 + B - medium
 + C - heavy
 
-Light frames are the mechanical skeletons for power armours and other 
+Light frames are the mechanical skeletons for power armours.
 This frame category is ideal for reconnaissance roles.
 Medium frames are all-rounders.
 Heavy frames are the foundations for lumbering giants.
@@ -84,7 +84,7 @@ Hardware can generate or use resources.
 
 ## 2.4 Software:
 
-Software is a key compontent in Electronic Warfare (EW) and Cyber Warfare (CW).
+Software is a key component in Electronic Warfare (EW) and Cyber Warfare (CW).
 Software has minimal hardware requirement.
 Overheated hardware can cause software errors.
 
