@@ -139,7 +139,7 @@ Below is a representation of a light mech in JSON format. // WIP
         "name": "generic light chassis",
         "software": [
           {
-            "id": "l6kaekd1uh",
+            "id": "5vdpuxhf50",
             "sw_id": "3",
             "type": "operating system",
             "name": "Mech OS 3.15"
